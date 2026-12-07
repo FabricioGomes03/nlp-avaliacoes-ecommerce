@@ -1,0 +1,86 @@
+{
+  "version": "202612071738",
+  "model": "tfidf_word12_char35 + LogisticRegression",
+  "C": 1.0,
+  "threshold": 0.42999999999999994,
+  "label": "1 = cliente NÃO recomendaria o produto",
+  "train_period": [
+    "2018-01-01",
+    "2018-04-01"
+  ],
+  "valid_period": [
+    "2018-04-01",
+    "2018-05-01"
+  ],
+  "test_metrics": {
+    "ROC-AUC": 0.963069823312146,
+    "PR-AUC": 0.9200199717431841,
+    "F1": 0.8743518715817885,
+    "Precisão": 0.8572423398328691,
+    "Recall": 0.8921582838092477,
+    "Brier": 0.056815264059206325,
+    "ECE": 0.016967275587388576,
+    "Limiar": 0.42999999999999994
+  },
+  "score_reference": {
+    "quantiles": [
+      1.2115181292592477e-06,
+      0.0014730384002015916,
+      0.0041307362193498,
+      0.008793351125418207,
+      0.017011283678452713,
+      0.035063044676416424,
+      0.08072334857670337,
+      0.2763770700063054,
+      0.7428618644435532,
+      0.9324139115138019,
+      0.9998503590826948
+    ]
+  },
+  "top_terms": {
+    "nao_recomenda": [
+      "nao gostei",
+      "nao recomendo",
+      "nao",
+      "nao funciona",
+      "pessimo",
+      "nao atendeu",
+      "ruim",
+      "nao vale",
+      "produto nao",
+      "nao recebi",
+      "muito pequeno",
+      "lento",
+      "horrivel",
+      "nao cumpre",
+      "baixa qualidade",
+      "de uso",
+      "pessima",
+      "nem",
+      "muito ruim",
+      "decepcao"
+    ],
+    "recomenda": [
+      "bom",
+      "otimo",
+      "muito bom",
+      "produto bom",
+      "excelente",
+      "otima",
+      "um pouco",
+      "so nao",
+      "de qualidade",
+      "boa",
+      "nao veio",
+      "nao trava",
+      "bem",
+      "top",
+      "perfeito",
+      "produto de",
+      "muito boa",
+      "bom produto",
+      "gostei",
+      "funcional"
+    ]
+  }
+}
